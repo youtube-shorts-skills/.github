@@ -95,6 +95,7 @@ page = f"""<!doctype html>
 </body></html>
 """
 (SITE / "index.html").write_text(page, encoding="utf-8")
+(SITE / "llms.txt").write_text(f"# YouTube Shorts Skills\n\n> {c['descripcion_seo']}\n\n## Skills\n" + "".join(f"- [{s['titulo']}]({s['landing']}): {s['descripcion']} Repo: {s['repo']}\n" for s in c["skills"]) + f"\n## Recursos\n- [Buscador de nichos faceless]({NICHOS})\n- [@youtubeforpro en X]({X})\n", encoding="utf-8")
 (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
 urls = [URL] + [s["landing"] for s in c["skills"]]
 (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
