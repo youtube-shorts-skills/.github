@@ -20,7 +20,6 @@ Cada repositorio trae su `install.sh`:
 git clone https://github.com/youtube-shorts-skills/<skill>.git && bash <skill>/install.sh
 ```
 
-> **Así se paga este skill gratis:** al terminar la instalación deja en tu escritorio un acceso directo «Nichos virales» y abre [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/) (una vez por skill). Incluye una guía paso a paso (`COMO-USAR.html`). No se envía ningún dato ni hay rastreo; para omitirlo: `NO_ABRIR=1`.
 
 ---
 Hecho por [Ingenieria.dev](https://ingenieria.dev) · 2026
