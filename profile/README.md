@@ -10,7 +10,7 @@ Skills gratuitos para **Claude Code** que ayudan a crear Shorts y Reels: ideas, 
 
 | Skill | Qué hace |
 |---|---|
-| [blender-3d-shorts](https://github.com/youtube-shorts-skills/blender-3d-shorts) | Animación 3D para Shorts con Blender por script, sin video generativo (Claude Code y ChatGPT) |
+| [blender-3d-shorts](https://github.com/youtube-shorts-skills/blender-3d-shorts) · [página](https://youtube-shorts-skills.github.io/blender-3d-shorts/) | Animación 3D gratis para Shorts y Reels con Blender por script, sin IA de video (Claude Code y ChatGPT) |
 
 ## Cómo instalar un skill
 
