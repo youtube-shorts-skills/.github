@@ -20,6 +20,7 @@
 | Skill | Qué hace | Links |
 |---|---|---|
 | **Shorts animados con Claude en 3D (Blender)** (`claude-blender-3d-faceless-shorts-generator`) | Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless, sin pagar IA de video. | [repo](https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator) · [página](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/) |
+| **Animación pixel art con IA (explicativos)** (`claude-pixel-art-animation-generator`) | Crea animación pixel art con IA gratis: videos explicativos con Claude o ChatGPT, con zoom al cuerpo y en bucle. | [repo](https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator) · [página](https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/) |
 
 Instalar cualquiera en Claude Code:
 

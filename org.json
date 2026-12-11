@@ -35,6 +35,15 @@
    "landing": "https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/",
    "portada": "https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/portada.jpg",
    "demo": "https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/ejemplo.jpg"
+  },
+  {
+   "nombre": "claude-pixel-art-animation-generator",
+   "titulo": "Animación pixel art con IA (explicativos)",
+   "descripcion": "Crea animación pixel art con IA gratis: videos explicativos con Claude o ChatGPT, con zoom al cuerpo y en bucle.",
+   "repo": "https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator",
+   "landing": "https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/",
+   "portada": "https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/portada.jpg",
+   "demo": "https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/ejemplo.jpg"
   }
  ],
  "ingresos_intro": "Canales animados sin mostrar la cara que hoy llegan a millones de vistas al mes. El ingreso es una estimación con vistas públicas y un RPM estimado; no es un dato de los canales.",
