@@ -1,0 +1,136 @@
+{
+ "titulo_seo": "Shorts animados con Claude: skills gratis de Claude Code para canales faceless",
+ "titular": "Shorts animados con Claude, gratis",
+ "descripcion_seo": "Skills gratis de Claude Code y ChatGPT para canales faceless: crea shorts y reels animados con IA y Blender, sin pagar video generativo. Skills nuevos cada semana.",
+ "keywords": [
+  "shorts animados con claude",
+  "skills claude code",
+  "skills claude gratis",
+  "canal faceless",
+  "canal faceless con claude",
+  "canal de youtube sin mostrar la cara",
+  "reels animados con claude",
+  "crear shorts animados con claude",
+  "como hacer videos animados con claude",
+  "videos animados con ia gratis",
+  "animaciones 3d con ia gratis",
+  "animacion blender con ia",
+  "claude code para youtube",
+  "nichos faceless",
+  "nichos virales youtube shorts 2026",
+  "nichos rentables youtube 2026"
+ ],
+ "que_es": [
+  "Skills gratis para Claude Code y ChatGPT: le dices qué Short quieres y el skill lo construye en tu computadora.",
+  "Pensados para canales faceless (sin mostrar la cara): animación, 3D, retos visuales y datos curiosos.",
+  "Sin pagar video generativo: usan programas gratis como Blender y la IA que ya tienes.",
+  "Cada skill trae su versión para Claude Code y para ChatGPT, con la misma plantilla y ejemplos para copiar."
+ ],
+ "skills": [
+  {
+   "nombre": "blender-3d-shorts",
+   "titulo": "Shorts animados en 3D con Blender",
+   "descripcion": "Animaciones 3D para Shorts y Reels con Blender por script, sin IA de video. De una frase a un MP4 vertical.",
+   "repo": "https://github.com/youtube-shorts-skills/blender-3d-shorts",
+   "landing": "https://youtube-shorts-skills.github.io/blender-3d-shorts/",
+   "portada": "https://youtube-shorts-skills.github.io/blender-3d-shorts/portada.jpg",
+   "demo": "https://youtube-shorts-skills.github.io/blender-3d-shorts/demo.gif"
+  }
+ ],
+ "ingresos_intro": "Canales animados sin mostrar la cara que hoy llegan a millones de vistas al mes. El ingreso es una estimación con vistas públicas y un RPM estimado; no es un dato de los canales.",
+ "ingresos": [
+  {
+   "nombre": "GameToons",
+   "ficha": "https://nichos-virales.ingenieria.dev/canales/gametoonsofficial",
+   "estilo": "animación 3D de videojuegos",
+   "vistas_mes": "~14 M",
+   "usd_mes": "7,000 – 28,000"
+  },
+  {
+   "nombre": "ratki",
+   "ficha": "https://nichos-virales.ingenieria.dev/canales/ratkidz",
+   "estilo": "animación estilo Minecraft",
+   "vistas_mes": "~12 M",
+   "usd_mes": "10,600 – 28,000"
+  },
+  {
+   "nombre": "Game Red ball",
+   "ficha": "https://nichos-virales.ingenieria.dev/canales/gameredballs",
+   "estilo": "juegos con física",
+   "vistas_mes": "~2 M",
+   "usd_mes": "3,300 – 8,700"
+  }
+ ],
+ "formula_ingreso": "vistas al mes × RPM ÷ 1,000. Ejemplo: 2,000,000 vistas × 0.20 USD ÷ 1,000 = 400 USD.",
+ "rpm_nota": "El RPM de los Shorts suele ir de 0.07 a 0.33 USD por cada 1,000 vistas; los videos largos y los nichos de dinero pagan mucho más. Fuente: creadores citados en nuestro resumen de 153 canales de tips.",
+ "nicho_viral": [
+  {
+   "titulo": "Busca outliers",
+   "texto": "Un outlier es un video con 5 veces o más las vistas normales de su canal (vistas ÷ promedio de sus últimos videos ≥ 5). En canales chicos, ese salto lo explica la idea, no la fama."
+  },
+  {
+   "titulo": "Mide el techo del nicho",
+   "texto": "Para vivir de AdSense conviene un nicho con más de 50 millones de vistas al mes entre todos sus canales."
+  },
+  {
+   "titulo": "Mira la retención, no solo vistas",
+   "texto": "En Shorts, menos de 40 % de «se quedaron a ver» casi nunca pasa de 10 mil vistas; los virales están en 80-85 %."
+  },
+  {
+   "titulo": "Elige por RPM",
+   "texto": "El nicho pesa más que las vistas: un creador reporta 64 M de vistas = 6 mil USD en un canal y 10 M = 45 mil USD en otro de marketing."
+  },
+  {
+   "titulo": "Calcula antes de producir",
+   "texto": "Vistas típicas por video × videos al mes × RPM ÷ 1,000 te dice si el nicho paga antes de invertir una hora."
+  }
+ ],
+ "historias": [
+  {
+   "titulo": "Un nicho «aburrido» que paga",
+   "texto": "Un canal sobre precios de la gasolina hizo 3.2 M de vistas y 10 mil USD en 19 días (RPM de 3.66 USD en su video principal), según Romayroh."
+  },
+  {
+   "titulo": "True crime documentado",
+   "texto": "Un canal faceless de casos reales y documentados facturó 2.3 M USD con 500 M de vistas, según Fabio Morena."
+  },
+  {
+   "titulo": "La expectativa real del primer mes",
+   "texto": "Un experimento de 30 días: 14 videos, 103 suscriptores, 4 mil vistas y 94 USD de afiliados (Stickman Matt). Crecer toma constancia."
+  }
+ ],
+ "consejos_faceless": [
+  "Saca los temas de outliers, no de tu cabeza: 70-80 % por datos y 20 % de pruebas propias.",
+  "Copia la estructura, no el contenido: lleva un formato que funcionó a otro nicho más grande.",
+  "El primer segundo decide: algo ya se mueve en el cuadro 1 y el texto plantea la pregunta.",
+  "Hazlo serie: personaje, paleta y tipo de pregunta fijos; la gente vuelve por lo reconocible.",
+  "Llegar a 1,000 suscriptores toma una mediana de 90 Shorts en canales de solo Shorts (vidIQ, 200 mil canales): constancia antes que suerte.",
+  "Desde febrero de 2027 el Programa de Socios pide 1,000 suscriptores y 8,000 horas, o 20 M de vistas de Shorts en 90 días."
+ ],
+ "faq": [
+  {
+   "q": "¿Qué es un canal faceless?",
+   "a": "Un canal de YouTube sin mostrar la cara: animación, voz, pantallas o gráficos. Los skills de esta organización están hechos para ese tipo de canal."
+  },
+  {
+   "q": "¿Los skills son gratis?",
+   "a": "Sí. Son gratuitos y usan programas gratis como Blender; no gastan créditos de video con IA."
+  },
+  {
+   "q": "¿Necesito Claude Code o sirve ChatGPT?",
+   "a": "Los dos. Cada skill trae una versión para Claude Code y otra para ChatGPT con la misma plantilla."
+  },
+  {
+   "q": "¿Cuánto se puede ganar con un canal de Shorts animados?",
+   "a": "Depende del nicho y del país de la audiencia. Los Shorts suelen pagar 0.07-0.33 USD por cada 1,000 vistas; los canales animados grandes de la tabla se estiman en miles de USD al mes. Es una estimación, no una promesa."
+  },
+  {
+   "q": "¿Cómo encuentro un nicho viral?",
+   "a": "Busca outliers (videos con 5x las vistas normales de su canal), revisa el techo del nicho y su RPM. El directorio nichos-virales.ingenieria.dev trae 1000 canales con sus cifras."
+  },
+  {
+   "q": "¿Cada cuánto suben skills nuevos?",
+   "a": "Cada semana. Sigue la organización en GitHub y a @youtubeforpro en X para enterarte."
+  }
+ ]
+}
