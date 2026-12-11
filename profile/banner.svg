@@ -1,21 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0f14"/><stop offset="1" stop-color="#1c1030"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff3d5a"/><stop offset="1" stop-color="#ff9f1c"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
-  <g opacity="0.18" fill="#ffffff">
-    <rect x="1010" y="40" width="130" height="232" rx="18"/><rect x="1080" y="70" width="130" height="232" rx="18" opacity="0.6"/>
+  <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2d95"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+  <rect width="1280" height="320" rx="24" fill="#000"/><rect width="1280" height="320" rx="24" fill="url(#grid)"/>
+  <g transform="translate(1020 60) scale(3.1)">
+  <defs><linearGradient id="bg-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d95"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="#07070b"/>
+  <g fill="none" stroke="url(#bg-g)" stroke-linecap="round">
+    <circle cx="32" cy="32" r="24" stroke-width="3.2" stroke-dasharray="118 33" transform="rotate(-70 32 32)"/>
+    <circle cx="32" cy="32" r="17.5" stroke-width="3.2" stroke-dasharray="80 30" transform="rotate(110 32 32)"/>
+    <circle cx="32" cy="32" r="11" stroke-width="3.2" stroke-dasharray="52 17" transform="rotate(-20 32 32)"/>
   </g>
-  <rect x="1030" y="58" width="130" height="232" rx="18" fill="url(#acc)"/>
-  <path d="M1080 140 L1080 208 L1132 174 Z" fill="#fff"/>
-  <text x="72" y="112" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ff9f1c" letter-spacing="3">YOUTUBE SHORTS SKILLS</text>
-  <text x="72" y="176" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Encuentra tu próximo nicho viral</text>
-  <text x="72" y="226" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#c9c6d6">1000 canales de Shorts con su nicho, vistas y formato — gratis</text>
-  <rect x="72" y="250" width="388" height="44" rx="22" fill="url(#acc)"/>
-  <text x="266" y="279" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">nichos-virales.ingenieria.dev →</text>
+  <path d="M28.5 26.5 L37.5 32 L28.5 37.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <text x="72" y="104" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#22d3ee" letter-spacing="3">YOUTUBE SHORTS SKILLS</text>
+  <text x="72" y="168" font-family="Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#fff" letter-spacing="-1.5">ENCUENTRA TU PRÓXIMO</text>
+  <text x="72" y="226" font-family="Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#ff2d95" letter-spacing="-1.5">NICHO VIRAL</text>
+  <rect x="72" y="252" width="372" height="42" rx="21" fill="url(#gg)"/>
+  <text x="258" y="280" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">nichos-virales.ingenieria.dev →</text>
 </svg>
