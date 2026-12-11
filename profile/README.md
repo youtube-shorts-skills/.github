@@ -19,7 +19,7 @@
 
 | Skill | Qué hace | Links |
 |---|---|---|
-| **Shorts animados en 3D con Blender** (`blender-3d-shorts`) | Animaciones 3D para Shorts y Reels con Blender por script, sin IA de video. De una frase a un MP4 vertical. | [repo](https://github.com/youtube-shorts-skills/blender-3d-shorts) · [página](https://youtube-shorts-skills.github.io/blender-3d-shorts/) |
+| **Shorts animados en 3D con Blender** (`claude-blender-3d-faceless-shorts-generator`) | Animaciones 3D para Shorts y Reels con Blender por script, sin IA de video. De una frase a un MP4 vertical. | [repo](https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator) · [página](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/) |
 
 Instalar cualquiera en Claude Code:
 
