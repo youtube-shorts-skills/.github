@@ -1,0 +1,14 @@
+name: Algo no funciona
+description: El skill no se instaló o el resultado salió mal
+labels: [bug]
+body:
+  - type: input
+    attributes: {label: Skill, placeholder: claude-blender-3d-faceless-shorts-generator}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: Sistema, options: [macOS, Windows, Linux]}
+  - type: dropdown
+    attributes: {label: Plataforma, options: [Claude Code, ChatGPT]}
+  - type: textarea
+    attributes: {label: ¿Qué pegaste y qué pasó?, description: Copia el mensaje de error o adjunta una captura. No pegues claves ni datos personales.}
+    validations: {required: true}

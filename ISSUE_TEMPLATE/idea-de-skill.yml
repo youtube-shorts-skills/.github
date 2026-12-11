@@ -1,0 +1,11 @@
+name: Idea de skill
+description: Propón un skill nuevo para crear Shorts o Reels con Claude o ChatGPT
+labels: [idea]
+body:
+  - type: textarea
+    attributes: {label: ¿Qué quieres lograr?, description: "Ej.: «shorts de datos curiosos con mapas animados»"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Canal o video de referencia (opcional)}
+  - type: dropdown
+    attributes: {label: ¿Dónde lo usarías?, options: [Claude Code, ChatGPT, Los dos]}
