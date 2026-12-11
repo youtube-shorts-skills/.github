@@ -6,6 +6,12 @@ Skills gratuitos para **Claude Code** que ayudan a crear Shorts y Reels: ideas, 
 
 🔎 **¿Buscas un nicho?** → [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/): directorio gratuito de 1000 canales de Shorts con su nicho, suscriptores, vistas, formato e idioma.
 
+## Skills
+
+| Skill | Qué hace |
+|---|---|
+| [blender-3d-shorts](https://github.com/youtube-shorts-skills/blender-3d-shorts) | Animación 3D para Shorts con Blender por script, sin video generativo (Claude Code y ChatGPT) |
+
 ## Cómo instalar un skill
 
 Cada repositorio trae su `install.sh`:
