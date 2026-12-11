@@ -6,6 +6,8 @@ Skills gratuitos para **Claude Code** que ayudan a crear Shorts y Reels: ideas, 
 
 🔎 **¿Buscas un nicho?** → [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/): directorio gratuito de 1000 canales de Shorts con su nicho, suscriptores, vistas, formato e idioma.
 
+> 🗓️ **Cada semana subimos skills nuevos y más nichos virales.** Sigue esta organización y a [@youtubeforpro](https://x.com/youtubeforpro) en X.
+
 ## Skills
 
 | Skill | Qué hace |
